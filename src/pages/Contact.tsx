@@ -7,7 +7,7 @@ import { socialLinks } from '../services/staticData';
 
 export const Contact: React.FC = () => {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
-  
+
   const faqs = [
     {
       q: 'Sản phẩm có thể mua ở đâu?',
@@ -35,14 +35,14 @@ export const Contact: React.FC = () => {
           <div className="relative w-full max-w-[1920px] mx-auto">
             {/* Full size image, no cropping */}
             <img src="/contact-hero.png" alt="Liên Hệ Creamtail" className="w-full h-auto block" onError={(e) => e.currentTarget.style.display = 'none'} />
-            
+
             {/* Reduced gradient fade at the bottom */}
             <div className="absolute inset-0 bg-gradient-to-t from-[#131045] via-[#131045]/40 to-transparent pointer-events-none"></div>
-            
+
             {/* Text Overlay placed at the bottom */}
             <div className="absolute inset-x-0 bottom-0 pb-[8%] px-6 md:px-[80px] text-center">
               <motion.h1 initial="initial" animate="animate" variants={motionVariants.fadeUp} className="text-[36px] md:text-[56px] lg:text-[72px] font-extrabold text-cream max-w-5xl mx-auto tracking-tight leading-tight drop-shadow-[0_10px_30px_rgba(0,0,0,0.8)]">
-                Cùng Tạo Nên <br className="hidden md:block"/> <span className="italic text-[#EC1678]">Điều Phi Thường</span>
+                Cùng Tạo Nên <br className="hidden md:block" /> <span className="italic text-[#EC1678]">Điều Phi Thường</span>
               </motion.h1>
             </div>
           </div>
@@ -56,7 +56,7 @@ export const Contact: React.FC = () => {
             </h2>
           </div>
           <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-0 rounded-[32px] overflow-hidden shadow-[0_40px_60px_-20px_rgba(10,8,35,0.8)] border border-[rgba(252,244,203,0.15)]">
-            
+
             {/* Contact Info Panel */}
             <div className="bg-[#131045]/40 backdrop-blur-[20px] p-12 lg:p-16 flex flex-col justify-between relative z-10" style={{ backgroundColor: '#131045' }}>
               <div className="space-y-12">
@@ -72,7 +72,7 @@ export const Contact: React.FC = () => {
                       <p className="text-[12px] font-semibold text-[#FCF4CB] opacity-70 uppercase tracking-widest mb-2">{item.label}</p>
                       <p className="text-[20px] font-semibold text-cream">
                         {item.value}
-                        {item.sub && <><br/><span className="text-[16px] font-normal text-[#e3e3de] opacity-80">{item.sub}</span></>}
+                        {/* {item.sub && <><br/><span className="text-[16px] font-normal text-[#e3e3de] opacity-80">{item.sub}</span></>} */}
                       </p>
                     </div>
                   </div>
@@ -106,16 +106,16 @@ export const Contact: React.FC = () => {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   <div>
                     <label className="block text-[12px] font-semibold uppercase tracking-widest text-[#FCF4CB] mb-3">HỌ VÀ TÊN *</label>
-                    <input className="w-full bg-[#131045]/90 border border-[#FCF4CB]/20 text-[#FCF4CB] rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] focus:border-[#EC1678] focus:outline-none placeholder-[#FCF4CB]/50 text-[16px]" placeholder="Nguyễn Văn A" type="text"/>
+                    <input className="w-full bg-[#131045]/90 border border-[#FCF4CB]/20 text-[#FCF4CB] rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] focus:border-[#EC1678] focus:outline-none placeholder-[#FCF4CB]/50 text-[16px]" placeholder="Nguyễn Văn A" type="text" />
                   </div>
                   <div>
                     <label className="block text-[12px] font-semibold uppercase tracking-widest text-[#FCF4CB] mb-3">SỐ ĐIỆN THOẠI *</label>
-                    <input className="w-full bg-[#131045]/90 border border-[#FCF4CB]/20 text-[#FCF4CB] rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] focus:border-[#EC1678] focus:outline-none placeholder-[#FCF4CB]/50 text-[16px]" placeholder="+84 90 000 0000" type="tel"/>
+                    <input className="w-full bg-[#131045]/90 border border-[#FCF4CB]/20 text-[#FCF4CB] rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] focus:border-[#EC1678] focus:outline-none placeholder-[#FCF4CB]/50 text-[16px]" placeholder="+84 90 000 0000" type="tel" />
                   </div>
                 </div>
                 <div>
                   <label className="block text-[12px] font-semibold uppercase tracking-widest text-[#FCF4CB] mb-3">ĐỊA CHỈ EMAIL *</label>
-                  <input className="w-full bg-[#131045]/90 border border-[#FCF4CB]/20 text-[#FCF4CB] rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] focus:border-[#EC1678] focus:outline-none placeholder-[#FCF4CB]/50 text-[16px]" placeholder="email@domain.com" type="email"/>
+                  <input className="w-full bg-[#131045]/90 border border-[#FCF4CB]/20 text-[#FCF4CB] rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] focus:border-[#EC1678] focus:outline-none placeholder-[#FCF4CB]/50 text-[16px]" placeholder="email@domain.com" type="email" />
                 </div>
                 <div>
                   <label className="block text-[12px] font-semibold uppercase tracking-widest text-[#FCF4CB] mb-3">MỤC ĐÍCH LIÊN HỆ</label>
@@ -150,11 +150,11 @@ export const Contact: React.FC = () => {
                 Tại Sao Nên <span className="italic text-[#EC1678]">Kết Nối</span> Với Chúng Tôi?
               </h2>
             </div>
-            
+
             <div className="relative max-w-5xl mx-auto">
               {/* Connecting Line (Desktop) */}
               <div className="hidden md:block absolute top-[60px] left-[15%] right-[15%] h-[2px] bg-gradient-to-r from-transparent via-[#EC1678]/50 to-transparent z-0"></div>
-              
+
               <div className="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-8 relative z-10">
                 {[
                   { icon: 'work', title: 'Nhà Đầu Tư' },
@@ -188,12 +188,12 @@ export const Contact: React.FC = () => {
             {faqs.map((faq, idx) => {
               const isOpen = openFaqIndex === idx;
               return (
-                <motion.div 
-                  key={idx} 
-                  initial={{ opacity: 0, y: 10 }} 
-                  whileInView={{ opacity: 1, y: 0 }} 
-                  viewport={{ once: true }} 
-                  transition={{ delay: idx * 0.1 }} 
+                <motion.div
+                  key={idx}
+                  initial={{ opacity: 0, y: 10 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: idx * 0.1 }}
                   className={`bg-[#131045]/40 backdrop-blur-[20px] rounded-2xl p-8 cursor-pointer shadow-sm border ${isOpen ? 'border-[#EC1678]/50' : 'border-[rgba(252,244,203,0.15)] hover:border-[#FCF4CB]/30'} transition-colors duration-300`}
                   onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
                 >

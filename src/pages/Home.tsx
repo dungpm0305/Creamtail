@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { PageWrapper } from '../components';
 import { motionVariants } from '../utils/motion';
 import { Link } from 'react-router-dom';
-import { Mouse, Droplet, Sliders, Film, Star, ArrowRight, AlertTriangle, Handshake, Store, Globe } from 'lucide-react';
+import { Mouse, Star, ArrowRight, AlertTriangle } from 'lucide-react';
 
 export const Home: React.FC = () => {
   const [expandedProducts, setExpandedProducts] = useState<Record<string, boolean>>({});
@@ -14,22 +14,22 @@ export const Home: React.FC = () => {
 
   return (
     <PageWrapper title="Trang Chủ" className="bg-primary text-cream font-primary antialiased overflow-x-hidden selection:bg-secondary selection:text-cream">
-      
+
       {/* Hero Section */}
       <section className="relative min-h-[95vh] flex items-center px-6 md:px-20 py-[160px] overflow-hidden">
         <div className="absolute inset-0 z-0 bg-primary">
           <div className="absolute inset-0 bg-gradient-to-r from-primary via-primary via-40% to-transparent z-10 pointer-events-none"></div>
-          <img alt="Gelato" className="w-full h-full object-contain object-right opacity-100 [mask-image:linear-gradient(to_right,transparent_20%,black_80%)]" src="/hero-banner.png"/>
+          <img alt="Gelato" className="w-full h-full object-contain object-right opacity-100 [mask-image:linear-gradient(to_right,transparent_20%,black_80%)]" src="/hero-banner.png" />
         </div>
         <div className="relative z-20 w-full max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
-          <motion.div 
+          <motion.div
             initial="initial"
             animate="animate"
             variants={motionVariants.fadeUp}
             className="lg:col-span-8 flex flex-col justify-center"
           >
             <h1 className="text-[48px] md:text-[72px] leading-[56px] md:leading-[84px] text-cream mb-8 font-extrabold tracking-tight uppercase">
-              Ngọt Vị Kem<br/>
+              Ngọt Vị Kem<br />
               <span className="text-secondary italic">Đậm Vị Men</span>
             </h1>
             <p className="text-[18px] leading-[30px] text-cream/80 max-w-2xl mb-12 border-l-2 border-secondary/50 pl-8 font-medium">
@@ -45,7 +45,7 @@ export const Home: React.FC = () => {
             </div>
           </motion.div>
         </div>
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0 }}
           animate={{ opacity: 0.6 }}
           transition={{ delay: 1, duration: 1 }}
@@ -63,7 +63,7 @@ export const Home: React.FC = () => {
 
         <div className="max-w-7xl mx-auto relative z-10">
           {/* Heading */}
-          <motion.div 
+          <motion.div
             initial="initial"
             whileInView="animate"
             viewport={{ once: true, margin: "-50px" }}
@@ -85,7 +85,7 @@ export const Home: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
 
             {/* USP Card 1 */}
-            <motion.div 
+            <motion.div
               initial="initial"
               whileInView="animate"
               viewport={{ once: true, margin: "-50px" }}
@@ -100,12 +100,12 @@ export const Home: React.FC = () => {
               />
               {/* Overlay Gradient */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-primary/70 to-transparent opacity-95 group-hover:opacity-100 transition-opacity duration-500" />
-              
+
               {/* Number badge */}
               <div className="absolute top-8 left-8 w-12 h-12 border border-secondary flex items-center justify-center bg-primary/40 backdrop-blur-sm">
                 <span className="text-secondary font-extrabold text-lg leading-none">01</span>
               </div>
-              
+
               {/* Content */}
               <div className="absolute inset-0 p-8 md:p-10 flex flex-col justify-end pointer-events-none">
                 <div className="w-10 h-[2px] bg-secondary mb-5" />
@@ -116,7 +116,7 @@ export const Home: React.FC = () => {
             </motion.div>
 
             {/* USP Card 2 */}
-            <motion.div 
+            <motion.div
               initial="initial"
               whileInView="animate"
               viewport={{ once: true, margin: "-50px" }}
@@ -132,12 +132,12 @@ export const Home: React.FC = () => {
               />
               {/* Overlay Gradient */}
               <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-primary/70 to-transparent opacity-95 group-hover:opacity-100 transition-opacity duration-500" />
-              
+
               {/* Number badge */}
               <div className="absolute top-8 left-8 w-12 h-12 border border-secondary flex items-center justify-center bg-primary/40 backdrop-blur-sm">
                 <span className="text-secondary font-extrabold text-lg leading-none">02</span>
               </div>
-              
+
               {/* Content */}
               <div className="absolute inset-0 p-8 md:p-10 flex flex-col justify-end pointer-events-none">
                 <div className="w-10 h-[2px] bg-secondary mb-5" />
@@ -153,7 +153,7 @@ export const Home: React.FC = () => {
 
       {/* Featured Products */}
       <section className="pt-[60px] pb-[80px] px-6 md:px-20 bg-primary">
-        <motion.div 
+        <motion.div
           initial="initial"
           whileInView="animate"
           viewport={{ once: true, margin: "-50px" }}
@@ -168,7 +168,7 @@ export const Home: React.FC = () => {
 
         <div className="max-w-7xl mx-auto">
           {/* Highlight Product */}
-          <motion.div 
+          <motion.div
             initial="initial"
             whileInView="animate"
             viewport={{ once: true, margin: "-50px" }}
@@ -195,7 +195,7 @@ export const Home: React.FC = () => {
             </div>
             <div className="relative z-10 md:w-1/2 flex justify-center">
               <div className="w-full max-w-lg aspect-[4/3] rounded-[32px] overflow-hidden shadow-[0_20px_60px_rgba(236,22,120,0.3)] border border-cream/20">
-                <img alt="Kem Quất Hồng Bì" className="w-full h-full object-cover" src="/kem-quat-hong-bi.png"/>
+                <img alt="Kem Quất Hồng Bì" className="w-full h-full object-cover" src="/kem-quat-hong-bi.png" />
               </div>
             </div>
           </motion.div>
@@ -203,7 +203,7 @@ export const Home: React.FC = () => {
           {/* Product Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {/* Product 1 */}
-            <motion.div 
+            <motion.div
               initial="initial"
               whileInView="animate"
               viewport={{ once: true, margin: "-50px" }}
@@ -212,7 +212,7 @@ export const Home: React.FC = () => {
             >
               <div className="h-56 mb-8 relative rounded-2xl overflow-hidden border border-cream/10">
                 <span className="absolute top-4 right-4 px-4 py-1.5 rounded-full bg-primary/80 text-cream text-[10px] tracking-wider backdrop-blur-md border border-cream/30 z-10 font-bold">Dưới 5% ABV</span>
-                <img alt="Kem Chanh Dây" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/product-1.png"/>
+                <img alt="Kem Chanh Dây" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/product-1.png" />
               </div>
               <h4 className="text-[20px] leading-[28px] text-cream mb-3 group-hover:text-secondary transition-colors font-bold">Kem Chanh Dây</h4>
               <p className={`text-[14px] leading-[22px] text-cream/70 mb-2 font-medium ${expandedProducts['home-p1'] ? '' : 'line-clamp-2'}`}>
@@ -230,7 +230,7 @@ export const Home: React.FC = () => {
             </motion.div>
 
             {/* Product 2 */}
-            <motion.div 
+            <motion.div
               initial="initial"
               whileInView="animate"
               viewport={{ once: true, margin: "-50px" }}
@@ -240,7 +240,7 @@ export const Home: React.FC = () => {
             >
               <div className="h-56 mb-8 relative rounded-2xl overflow-hidden border border-cream/10">
                 <span className="absolute top-4 right-4 px-4 py-1.5 rounded-full bg-primary/80 text-cream text-[10px] tracking-wider backdrop-blur-md border border-cream/30 z-10 font-bold">Dưới 5% ABV</span>
-                <img alt="Kem Dâu Tằm" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/product-2.png"/>
+                <img alt="Kem Dâu Tằm" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/product-2.png" />
               </div>
               <h4 className="text-[20px] leading-[28px] text-cream mb-3 group-hover:text-secondary transition-colors font-bold">Kem Dâu Tằm</h4>
               <p className={`text-[14px] leading-[22px] text-cream/70 mb-2 font-medium ${expandedProducts['home-p2'] ? '' : 'line-clamp-2'}`}>
@@ -258,7 +258,7 @@ export const Home: React.FC = () => {
             </motion.div>
 
             {/* Product 3 */}
-            <motion.div 
+            <motion.div
               initial="initial"
               whileInView="animate"
               viewport={{ once: true, margin: "-50px" }}
@@ -268,7 +268,7 @@ export const Home: React.FC = () => {
             >
               <div className="h-56 mb-8 relative rounded-2xl overflow-hidden border border-cream/10">
                 <span className="absolute top-4 right-4 px-4 py-1.5 rounded-full bg-primary/80 text-cream text-[10px] tracking-wider backdrop-blur-md border border-cream/30 z-10 font-bold">Dưới 5% ABV</span>
-                <img alt="Kem Mận Hà Nội" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/product-3.png"/>
+                <img alt="Kem Mận Hà Nội" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/product-3.png" />
               </div>
               <h4 className="text-[20px] leading-[28px] text-cream mb-3 group-hover:text-secondary transition-colors font-bold">Kem Mận Hà Nội</h4>
               <p className={`text-[14px] leading-[22px] text-cream/70 mb-2 font-medium ${expandedProducts['home-p3'] ? '' : 'line-clamp-2'}`}>
@@ -286,7 +286,7 @@ export const Home: React.FC = () => {
             </motion.div>
 
             {/* Product 4 */}
-            <motion.div 
+            <motion.div
               initial="initial"
               whileInView="animate"
               viewport={{ once: true, margin: "-50px" }}
@@ -296,7 +296,7 @@ export const Home: React.FC = () => {
             >
               <div className="h-56 mb-8 relative rounded-2xl overflow-hidden border border-cream/10">
                 <span className="absolute top-4 right-4 px-4 py-1.5 rounded-full bg-primary/80 text-cream text-[10px] tracking-wider backdrop-blur-md border border-cream/30 z-10 font-bold">Dưới 5% ABV</span>
-                <img alt="Kem Mơ Má Đào" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/product-4.png"/>
+                <img alt="Kem Mơ Má Đào" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="/product-4.png" />
               </div>
               <h4 className="text-[20px] leading-[28px] text-cream mb-3 group-hover:text-secondary transition-colors font-bold">Kem Mơ Má Đào</h4>
               <p className={`text-[14px] leading-[22px] text-cream/70 mb-2 font-medium ${expandedProducts['home-p4'] ? '' : 'line-clamp-2'}`}>
@@ -316,7 +316,7 @@ export const Home: React.FC = () => {
 
           <div className="text-center mt-16 flex justify-center">
             <span className="text-cream/60 text-[16px] tracking-wider flex items-center gap-2 font-bold">
-              <AlertTriangle size={20} className="text-secondary" /> 
+              <AlertTriangle size={20} className="text-secondary" />
               Tất cả sản phẩm Creamtail có chứa cồn. Chỉ dành cho người từ 18 tuổi trở lên.
             </span>
           </div>
