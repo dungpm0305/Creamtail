@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-primary bg-primary text-cream;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* PREMIUM TEXTURE SYSTEM */
+  
+  /* 1. Stacking Context for Sections */
+  /* Ensures z-index: -1 textures stay behind content but above backgrounds */
+  section, footer, main {
+    position: relative;
+    z-index: 0;
+  }
+
+  /* 2. Navy Background Texture */
+  /* Global body texture */
+  body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: 
+      radial-gradient(ellipse at 50% 0%, rgba(252, 244, 203, 0.04) 0%, transparent 70%),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.5' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.05;
+    mix-blend-mode: overlay;
+  }
+
+  /* Texture for specific navy sections and large background divs */
+  section.bg-primary::before,
+  section.bg-\[\#131045\]::before,
+  div.bg-primary.absolute.inset-0::before,
+  div.bg-\[\#131045\].absolute.inset-0::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: 
+      radial-gradient(ellipse at 50% 0%, rgba(252, 244, 203, 0.04) 0%, transparent 70%),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.5' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.05;
+    mix-blend-mode: overlay;
+  }
+  
+  /* Ensure absolute background divs form a stacking context */
+  div.bg-primary.absolute.inset-0,
+  div.bg-\[\#131045\].absolute.inset-0 {
+    z-index: 0;
+  }
+
+  /* Hero Section Special Case: Apply texture over the left-side gradient but mask it from the image */
+  div.bg-gradient-to-r.from-primary::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: 
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.5' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.05;
+    mix-blend-mode: overlay;
+    -webkit-mask-image: linear-gradient(to right, black 40%, transparent 80%);
+    mask-image: linear-gradient(to right, black 40%, transparent 80%);
+  }
+
+  /* 3. Cream Background Texture */
+  section.bg-cream::before,
+  section.bg-\[\#FCF4CB\]::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: 
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.03;
+    mix-blend-mode: multiply; /* Creates tactile paper feel */
+  }
+
+  /* 4. Section Depth (Subtle Shadows) */
+  section.bg-cream, 
+  section.bg-\[\#FCF4CB\] {
+    box-shadow: inset 0 20px 40px -20px rgba(19, 16, 69, 0.08);
+  }
+  
+  section.bg-primary, 
+  section.bg-\[\#131045\] {
+    box-shadow: inset 0 20px 40px -20px rgba(0, 0, 0, 0.25);
+  }
+
+  /* Typography System - Mobile First */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold tracking-tight;
+  }
+
+  .text-display {
+    @apply text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight;
+  }
+  
+  .text-h1 {
+    @apply text-4xl md:text-5xl lg:text-6xl font-bold leading-tight;
+  }
+  
+  .text-h2 {
+    @apply text-3xl md:text-4xl lg:text-5xl font-bold leading-tight;
+  }
+  
+  .text-h3 {
+    @apply text-2xl md:text-3xl lg:text-4xl font-semibold leading-snug;
+  }
+  
+  .text-body-large {
+    @apply text-lg md:text-xl font-medium leading-relaxed;
+  }
+  
+  .text-body {
+    @apply text-base font-normal leading-relaxed;
+  }
+  
+  .text-body-small {
+    @apply text-sm font-normal leading-normal;
+  }
+  
+  .text-caption {
+    @apply text-xs font-semibold uppercase tracking-wider;
+  }
+}
+
+@layer utilities {
+  .transition-system-fast {
+    transition: all var(--transition-fast);
+  }
+  .transition-system-normal {
+    transition: all var(--transition-normal);
+  }
+  .transition-system-slow {
+    transition: all var(--transition-slow);
+  }
+}

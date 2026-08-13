@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Liên Hệ - Creamtail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "tertiary-fixed": "#ffd9e1",
+                "surface-container-lowest": "#0d0f0c",
+                "primary-fixed-dim": "#c3c0ff",
+                "surface-bright": "#383a36",
+                "surface-container-high": "#292a27",
+                "on-secondary": "#353115",
+                "on-error": "#690005",
+                "surface-dim": "#121411",
+                "surface": "#121411",
+                "on-tertiary-fixed": "#3f001b",
+                "outline-variant": "#47464f",
+                "on-secondary-container": "#c0b993",
+                "on-primary-fixed-variant": "#424176",
+                "background": "#121411",
+                "on-background": "#e3e3de",
+                "on-primary-fixed": "#161448",
+                "outline": "#928f9a",
+                "secondary-fixed-dim": "#cec7a1",
+                "primary-fixed": "#e2dfff",
+                "on-tertiary": "#65002f",
+                "surface-container-highest": "#343532",
+                "inverse-surface": "#e3e3de",
+                "inverse-primary": "#5a5990",
+                "primary-container": "#131045",
+                "error": "#ffb4ab",
+                "on-secondary-fixed": "#1f1c04",
+                "tertiary-container": "#390018",
+                "surface-tint": "#c3c0ff",
+                "on-surface": "#e3e3de",
+                "error-container": "#93000a",
+                "secondary-fixed": "#ebe3bb",
+                "on-secondary-fixed-variant": "#4c472a",
+                "surface-container-low": "#1b1c19",
+                "secondary": "#cec7a1",
+                "primary": "#c3c0ff",
+                "surface-variant": "#343532",
+                "secondary-container": "#4e4a2c",
+                "on-primary": "#2c2a5e",
+                "on-surface-variant": "#c8c5d0",
+                "inverse-on-surface": "#30312e",
+                "on-primary-container": "#7e7cb5",
+                "on-error-container": "#ffdad6",
+                "on-tertiary-container": "#f5227e",
+                "tertiary-fixed-dim": "#ffb1c5",
+                "on-tertiary-fixed-variant": "#8f0045",
+                "tertiary": "#ffb1c5",
+                "surface-container": "#1f201d"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "stack-md": "16px",
+                "stack-lg": "32px",
+                "gutter": "32px",
+                "stack-sm": "8px",
+                "section-gap": "160px",
+                "margin-mobile": "24px",
+                "margin-desktop": "80px"
+        },
+        "fontFamily": {
+                "body-md": [
+                        "Montserrat"
+                ],
+                "subtitle-lg": [
+                        "Montserrat"
+                ],
+                "display-xl-mobile": [
+                        "Montserrat"
+                ],
+                "headline-lg": [
+                        "Montserrat"
+                ],
+                "display-xl": [
+                        "Montserrat"
+                ],
+                "body-lg": [
+                        "Montserrat"
+                ],
+                "label-sm": [
+                        "Montserrat"
+                ],
+                "headline-md": [
+                        "Montserrat"
+                ]
+        },
+        "fontSize": {
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "26px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "subtitle-lg": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-xl-mobile": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "800"
+                        }
+                ],
+                "headline-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "58px",
+                                "fontWeight": "800"
+                        }
+                ],
+                "display-xl": [
+                        "72px",
+                        {
+                                "lineHeight": "84px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "800"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "30px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        body {
+            background-color: #131045; /* Base Layer Navy */
+            color: #e3e3de; /* Creamy white text */
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .glass-panel {
+            background: rgba(19, 16, 69, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(252, 244, 203, 0.15); /* Cream border */
+        }
+        .soft-shadow {
+            box-shadow: 0 40px 60px -20px rgba(10, 8, 35, 0.8);
+        }
+        .cream-bg {
+            background-color: #FCF4CB;
+            color: #131045;
+        }
+        .accent-pink {
+            color: #EC1678;
+        }
+        .bg-accent-pink {
+            background-color: #EC1678;
+        }
+        .input-field {
+            background-color: rgba(19, 16, 69, 0.9);
+            border: 1px solid rgba(252, 244, 203, 0.2);
+            color: #FCF4CB;
+        }
+        .input-field:focus {
+            border-color: #EC1678;
+            box-shadow: 0 0 0 1px #EC1678;
+            outline: none;
+        }
+        .input-field::placeholder {
+            color: rgba(252, 244, 203, 0.5);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-stack-md bg-[#131045]/80 backdrop-blur-md border-b border-outline-variant/15">
+<div class="font-headline-md text-headline-md font-bold text-white">Creamtail</div>
+<!-- Desktop Nav -->
+<div class="hidden md:flex space-x-gutter">
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#FCF4CB] hover:text-[#EC1678] transition-colors hover:opacity-80 transition-all duration-300" href="#">Trang Chủ</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#FCF4CB] hover:text-[#EC1678] transition-colors hover:opacity-80 transition-all duration-300" href="#">Giới Thiệu</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#FCF4CB] hover:text-[#EC1678] transition-colors hover:opacity-80 transition-all duration-300" href="#">Về Chúng Tôi</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#FCF4CB] hover:text-[#EC1678] transition-colors hover:opacity-80 transition-all duration-300" href="#">Sản Phẩm</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#EC1678] border-b-2 border-[#EC1678] pb-1 hover:opacity-80 transition-all duration-300" href="#">Liên Hệ</a>
+</div>
+<button class="hidden md:block px-6 py-3 rounded-full bg-accent-pink text-white font-subtitle-lg text-sm hover:opacity-90 transition-opacity">Khám Phá</button>
+<!-- Mobile Menu Icon -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<main class="flex-grow pt-[100px]">
+<!-- Hero Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop text-center flex flex-col items-center justify-center relative">
+<div class="flex items-center space-x-4 mb-8">
+<div class="h-px w-12 bg-outline-variant"></div>
+<span class="font-label-sm text-[#FCF4CB] uppercase tracking-widest">KẾT NỐI VỚI CHÚNG TÔI</span>
+<div class="h-px w-12 bg-outline-variant"></div>
+</div>
+<h1 class="font-display-xl-mobile md:font-display-xl text-on-surface mb-6 max-w-4xl mx-auto">
+                Cùng Tạo Nên <br class="hidden md:block"/> <span class="italic font-light accent-pink">Điều Phi Thường</span>
+</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto mt-6">
+                Nhà đầu tư, đối tác phân phối, truyền thông hay những tâm hồn yêu ẩm thực — chúng tôi luôn muốn được lắng nghe bạn.
+            </p>
+</section>
+<!-- Contact Form & Info Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop relative">
+<div class="text-center mb-16">
+<span class="font-label-sm accent-pink uppercase tracking-widest mb-4 block">HỖ TRỢ TRỰC TUYẾN</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-white">
+                    Chúng Tôi Luôn <span class="italic font-light accent-pink">Sẵn Sàng</span>
+</h2>
+<p class="font-body-md mt-4 text-[#e3e3de]">Phản hồi trong vòng 24 giờ làm việc</p>
+</div>
+<div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-0 rounded-[32px] overflow-hidden soft-shadow border border-[rgba(252,244,203,0.15)]">
+<!-- Contact Info Panel (Navy Glassmorphism) -->
+<div class="glass-panel p-12 lg:p-16 flex flex-col justify-between relative z-10" style="background-color: #131045;">
+<div class="space-y-12">
+<!-- Email -->
+<div class="flex items-start space-x-6">
+<span class="material-symbols-outlined text-[#FCF4CB] mt-1" style="font-variation-settings: 'FILL' 0;">mail</span>
+<div>
+<p class="font-label-sm text-[#FCF4CB] opacity-70 uppercase tracking-widest mb-2">EMAIL</p>
+<p class="font-subtitle-lg text-white">hello@creamtail.vn</p>
+</div>
+</div>
+<!-- Phone -->
+<div class="flex items-start space-x-6">
+<span class="material-symbols-outlined text-[#FCF4CB] mt-1" style="font-variation-settings: 'FILL' 0;">call</span>
+<div>
+<p class="font-label-sm text-[#FCF4CB] opacity-70 uppercase tracking-widest mb-2">SỐ ĐIỆN THOẠI (ZALO)</p>
+<p class="font-subtitle-lg text-white">+84 90 123 4567</p>
+</div>
+</div>
+<!-- Address -->
+<div class="flex items-start space-x-6">
+<span class="material-symbols-outlined text-[#FCF4CB] mt-1" style="font-variation-settings: 'FILL' 0;">location_on</span>
+<div>
+<p class="font-label-sm text-[#FCF4CB] opacity-70 uppercase tracking-widest mb-2">ĐỊA CHỈ</p>
+<p class="font-subtitle-lg text-white">Thành phố Hồ Chí Minh, Việt Nam<br/><span class="font-body-md text-[#e3e3de] opacity-80">(Đại lý Ủy quyền &amp; Kho)</span></p>
+</div>
+</div>
+<!-- Hours -->
+<div class="flex items-start space-x-6">
+<span class="material-symbols-outlined text-[#FCF4CB] mt-1" style="font-variation-settings: 'FILL' 0;">schedule</span>
+<div>
+<p class="font-label-sm text-[#FCF4CB] opacity-70 uppercase tracking-widest mb-2">THỜI GIAN LÀM VIỆC</p>
+<p class="font-subtitle-lg text-white">9:00 Sáng - 18:00 Tối</p>
+</div>
+</div>
+</div>
+<div class="mt-16 pt-8 border-t border-[rgba(252,244,203,0.15)]">
+<div class="flex space-x-6 mb-8">
+<a class="text-white hover:text-[#EC1678] transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+</div>
+<button class="w-full py-4 px-6 rounded-2xl border border-[rgba(252,244,203,0.3)] text-white flex items-center justify-center space-x-3 hover:bg-[rgba(252,244,203,0.1)] transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<div class="text-left">
+<span class="block font-subtitle-lg text-sm">Mở Bản Đồ Trực Tuyến</span>
+<span class="block font-body-md text-xs text-[#e3e3de]">Xem đường đi trên Google Maps</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Form Panel -->
+<div class="glass-panel p-12 lg:p-16 text-white border-l border-[rgba(252,244,203,0.15)]">
+<h3 class="font-headline-md mb-2">Gửi Tin Nhắn</h3>
+<p class="font-body-md text-[#e3e3de] mb-10">Xin điền đủ thông tin, chúng tôi sẽ liên hệ trong thời gian sớm nhất.</p>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-[#FCF4CB] mb-3">HỌ VÀ TÊN *</label>
+<input class="w-full input-field rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] font-body-md" placeholder="Nguyễn Văn A" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-[#FCF4CB] mb-3">SỐ ĐIỆN THOẠI *</label>
+<input class="w-full input-field rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] font-body-md" placeholder="+84 90 000 0000" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-[#FCF4CB] mb-3">ĐỊA CHỈ EMAIL *</label>
+<input class="w-full input-field rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] font-body-md" placeholder="email@domain.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-[#FCF4CB] mb-3">MỤC ĐÍCH LIÊN HỆ</label>
+<div class="relative">
+<select class="w-full input-field rounded-xl px-6 py-4 appearance-none focus:ring-2 focus:ring-[#EC1678] font-body-md">
+<option>Chọn mục đích...</option>
+<option>Đầu Tư</option>
+<option>Phân Phối</option>
+<option>Báo Chí</option>
+</select>
+<span class="material-symbols-outlined absolute right-6 top-1/2 -translate-y-1/2 text-[#FCF4CB] pointer-events-none">expand_more</span>
+</div>
+</div>
+<div>
+<label class="block font-label-sm uppercase tracking-widest text-[#FCF4CB] mb-3">NỘI DUNG LIÊN HỆ *</label>
+<textarea class="w-full input-field rounded-xl px-6 py-4 focus:ring-2 focus:ring-[#EC1678] font-body-md resize-none" placeholder="Chia sẻ với chúng tôi về sự quan tâm của bạn, dự án cần hợp tác hoặc bất kỳ câu hỏi nào..." rows="4"></textarea>
+</div>
+<button class="w-full bg-accent-pink text-white font-subtitle-lg py-5 rounded-full mt-8 hover:opacity-90 transition-opacity shadow-[inset_0_2px_4px_rgba(255,255,255,0.3)]" type="submit">
+                            Gửi Tin Nhắn
+                        </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Values Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop text-center">
+<div class="mb-16">
+<span class="font-label-sm text-[#FCF4CB] uppercase tracking-widest mb-4 block">MỞ RỘNG TẦM NHÌN</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-on-surface">
+                    Tại Sao Nên <span class="italic font-light accent-pink">Kết Nối</span> Với Chúng Tôi?
+                </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+<!-- Card 1 -->
+<div class="glass-panel p-10 rounded-[32px] text-left hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-[#FCF4CB] text-4xl mb-6 block" style="font-variation-settings: 'FILL' 1;">work</span>
+<h3 class="font-headline-md text-on-surface mb-4 text-xl">Nhà Đầu Tư</h3>
+<p class="font-body-md text-on-surface-variant">Tham gia vào một startup đang thay đổi cục diện thị trường tráng miệng cao cấp tại Việt Nam với tốc độ tăng trưởng ấn tượng và quy trình đột phá.</p>
+</div>
+<!-- Card 2 -->
+<div class="glass-panel p-10 rounded-[32px] text-left hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-[#FCF4CB] text-4xl mb-6 block" style="font-variation-settings: 'FILL' 1;">handshake</span>
+<h3 class="font-headline-md text-on-surface mb-4 text-xl">Đối Tác Phân Phối</h3>
+<p class="font-body-md text-on-surface-variant">Mang sản phẩm độc đáo của Creamtail vào thực đơn nhà hàng, khách sạn cao cấp của bạn, tạo điểm nhấn mới lạ và đẳng cấp cho thực khách quốc tế.</p>
+</div>
+<!-- Card 3 -->
+<div class="glass-panel p-10 rounded-[32px] text-left hover:-translate-y-2 transition-transform duration-300">
+<span class="material-symbols-outlined text-[#FCF4CB] text-4xl mb-6 block" style="font-variation-settings: 'FILL' 1;">newspaper</span>
+<h3 class="font-headline-md text-on-surface mb-4 text-xl">Truyền Thông &amp; Báo Chí</h3>
+<p class="font-body-md text-on-surface-variant">Cùng chúng tôi lan tỏa câu chuyện về người Việt làm ra món tráng miệng xa xỉ mang đậm hồn cốt nông sản nội địa và vươn tầm thế giới.</p>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<span class="font-label-sm accent-pink uppercase tracking-widest mb-4 block">THÔNG TIN HỮU ÍCH</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-white">
+                    Giải Đáp <span class="italic font-light accent-pink">Nhanh</span>
+</h2>
+</div>
+<div class="max-w-4xl mx-auto space-y-4">
+<!-- FAQ Item 1 (Open) -->
+<div class="glass-panel rounded-2xl p-8 cursor-pointer shadow-sm border border-[rgba(252,244,203,0.15)]">
+<div class="flex justify-between items-center mb-4">
+<h4 class="font-subtitle-lg text-white accent-pink">Sản phẩm có thể mua ở đâu?</h4>
+<span class="material-symbols-outlined accent-pink">expand_less</span>
+</div>
+<p class="font-body-md text-[#e3e3de] pr-8">Hiện tại các sản phẩm của Creamtail có mặt tại các cửa hàng đối tác phân phối chính thức và chuỗi nhà hàng cao cấp. Bạn cũng có thể đặt mua trực tiếp qua website của chúng tôi để được giao hàng tận nơi với quy trình bảo quản lạnh khép kín.</p>
+</div>
+<!-- FAQ Item 2 -->
+<div class="glass-panel rounded-2xl p-8 cursor-pointer shadow-sm flex justify-between items-center border border-[rgba(252,244,203,0.15)]">
+<h4 class="font-subtitle-lg text-[#FCF4CB]">Sản phẩm bảo quản như thế nào?</h4>
+<span class="material-symbols-outlined text-[#FCF4CB]">expand_more</span>
+</div>
+<!-- FAQ Item 3 -->
+<div class="glass-panel rounded-2xl p-8 cursor-pointer shadow-sm flex justify-between items-center border border-[rgba(252,244,203,0.15)]">
+<h4 class="font-subtitle-lg text-[#FCF4CB]">Creamtail có nhận đơn hàng số lượng lớn không?</h4>
+<span class="material-symbols-outlined text-[#FCF4CB]">expand_more</span>
+</div>
+<!-- FAQ Item 4 -->
+<div class="glass-panel rounded-2xl p-8 cursor-pointer shadow-sm flex justify-between items-center border border-[rgba(252,244,203,0.15)]">
+<h4 class="font-subtitle-lg text-[#FCF4CB]">Sản phẩm có an toàn cho phụ nữ có thai không?</h4>
+<span class="material-symbols-outlined text-[#FCF4CB]">expand_more</span>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#131045] w-full py-section-gap px-margin-desktop flex flex-col md:flex-row justify-between gap-gutter border-t border-[rgba(252,244,203,0.15)]">
+<div class="max-w-xs">
+<div class="font-headline-md text-headline-md text-white mb-6 font-bold">Creamtail</div>
+<p class="font-body-md text-[#e3e3de] mb-8">Premium Gelato thủ công kết hợp cùng cảm hứng trái cây lên men. Tinh tế, tươi mới và tràn đầy cảm xúc.</p>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full border border-[rgba(252,244,203,0.3)] flex items-center justify-center text-white hover:text-[#EC1678] hover:border-[#EC1678] transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">person</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-[rgba(252,244,203,0.3)] flex items-center justify-center text-white hover:text-[#EC1678] hover:border-[#EC1678] transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-16 lg:gap-32">
+<div>
+<h4 class="font-subtitle-lg text-[#FCF4CB] mb-6">Khám Phá</h4>
+<ul class="space-y-4 font-body-md text-[#e3e3de]">
+<li><a class="hover:text-[#EC1678] transition-colors" href="#">Trang Chủ</a></li>
+<li><a class="hover:text-[#EC1678] transition-colors" href="#">Giới Thiệu</a></li>
+<li><a class="hover:text-[#EC1678] transition-colors" href="#">Về Chúng Tôi</a></li>
+<li><a class="hover:text-[#EC1678] transition-colors" href="#">Sản Phẩm</a></li>
+<li><a class="hover:text-[#EC1678] transition-colors" href="#">Liên Hệ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-subtitle-lg text-[#FCF4CB] mb-6">Liên Hệ</h4>
+<ul class="space-y-4 font-body-md text-[#e3e3de]">
+<li class="flex items-start space-x-3">
+<span class="material-symbols-outlined text-sm mt-1 text-[#EC1678]">location_on</span>
+<span>TP. Hồ Chí Minh, Việt Nam</span>
+</li>
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-sm text-[#EC1678]">call</span>
+<span>0123 456 789</span>
+</li>
+<li class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-sm text-[#EC1678]">mail</span>
+<span>hello@creamtail.vn</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Copyright bar -->
+<div class="absolute bottom-0 left-0 w-full px-margin-desktop py-8 border-t border-[rgba(252,244,203,0.15)] flex flex-col md:flex-row justify-between items-center text-[#e3e3de] font-label-sm uppercase tracking-widest text-xs">
+<p>© 2024 CREAMTAIL. PREMIUM GELATO.</p>
+<div class="flex space-x-6 mt-4 md:mt-0">
+<a class="hover:text-[#EC1678] transition-colors" href="#">Sản Phẩm</a>
+<a class="hover:text-[#EC1678] transition-colors" href="#">Câu Chuyện</a>
+<a class="hover:text-[#EC1678] transition-colors" href="#">Liên Hệ</a>
+<a class="hover:text-[#EC1678] transition-colors" href="#">Điều Khoản</a>
+<a class="hover:text-[#EC1678] transition-colors" href="#">Bảo Mật</a>
+</div>
+</div>
+</footer>
+</body></html>

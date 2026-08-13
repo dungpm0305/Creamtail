@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Về Chúng Tôi - Creamtail</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "tertiary-fixed": "#ffd9e1",
+                "surface-container-lowest": "#0d0f0c",
+                "primary-fixed-dim": "#c3c0ff",
+                "surface-bright": "#383a36",
+                "surface-container-high": "#292a27",
+                "on-secondary": "#353115",
+                "on-error": "#690005",
+                "surface-dim": "#121411",
+                "surface": "#121411",
+                "on-tertiary-fixed": "#3f001b",
+                "outline-variant": "#47464f",
+                "on-secondary-container": "#c0b993",
+                "on-primary-fixed-variant": "#424176",
+                "background": "#121411",
+                "on-background": "#e3e3de",
+                "on-primary-fixed": "#161448",
+                "outline": "#928f9a",
+                "secondary-fixed-dim": "#cec7a1",
+                "primary-fixed": "#e2dfff",
+                "on-tertiary": "#65002f",
+                "surface-container-highest": "#343532",
+                "inverse-surface": "#e3e3de",
+                "inverse-primary": "#5a5990",
+                "primary-container": "#131045",
+                "error": "#ffb4ab",
+                "on-secondary-fixed": "#1f1c04",
+                "tertiary-container": "#390018",
+                "surface-tint": "#c3c0ff",
+                "on-surface": "#e3e3de",
+                "error-container": "#93000a",
+                "secondary-fixed": "#ebe3bb",
+                "on-secondary-fixed-variant": "#4c472a",
+                "surface-container-low": "#1b1c19",
+                "secondary": "#cec7a1",
+                "primary": "#c3c0ff",
+                "surface-variant": "#343532",
+                "secondary-container": "#4e4a2c",
+                "on-primary": "#2c2a5e",
+                "on-surface-variant": "#c8c5d0",
+                "inverse-on-surface": "#30312e",
+                "on-primary-container": "#7e7cb5",
+                "on-error-container": "#ffdad6",
+                "on-tertiary-container": "#f5227e",
+                "tertiary-fixed-dim": "#ffb1c5",
+                "on-tertiary-fixed-variant": "#8f0045",
+                "tertiary": "#ffb1c5",
+                "surface-container": "#1f201d"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "stack-md": "16px",
+                "stack-lg": "32px",
+                "gutter": "32px",
+                "stack-sm": "8px",
+                "section-gap": "160px",
+                "margin-mobile": "24px",
+                "margin-desktop": "80px"
+        },
+        "fontFamily": {
+                "body-md": [
+                        "Montserrat"
+                ],
+                "subtitle-lg": [
+                        "Montserrat"
+                ],
+                "display-xl-mobile": [
+                        "Montserrat"
+                ],
+                "headline-lg": [
+                        "Montserrat"
+                ],
+                "display-xl": [
+                        "Montserrat"
+                ],
+                "body-lg": [
+                        "Montserrat"
+                ],
+                "label-sm": [
+                        "Montserrat"
+                ],
+                "headline-md": [
+                        "Montserrat"
+                ]
+        },
+        "fontSize": {
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "26px",
+                                "fontWeight": "400"
+                        }
+                ],
+                "subtitle-lg": [
+                        "20px",
+                        {
+                                "lineHeight": "28px",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-xl-mobile": [
+                        "48px",
+                        {
+                                "lineHeight": "56px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "800"
+                        }
+                ],
+                "headline-lg": [
+                        "48px",
+                        {
+                                "lineHeight": "58px",
+                                "fontWeight": "800"
+                        }
+                ],
+                "display-xl": [
+                        "72px",
+                        {
+                                "lineHeight": "84px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "800"
+                        }
+                ],
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "30px",
+                                "fontWeight": "500"
+                        }
+                ],
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "headline-md": [
+                        "32px",
+                        {
+                                "lineHeight": "40px",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+        .glass-panel {
+            background: rgba(252, 244, 203, 0.05);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(252, 244, 203, 0.15);
+        }
+        .soft-shadow {
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(236, 22, 120, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-[#131045] text-white font-body-md antialiased overflow-x-hidden selection:bg-[#EC1678] selection:text-white">
+<!-- TopNavBar -->
+<nav class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-margin-mobile md:px-margin-desktop py-stack-md bg-[#131045]/90 backdrop-blur-md border-b border-[#FCF4CB]/10">
+<div class="font-headline-md text-headline-md font-bold text-[#EC1678]">
+            Creamtail
+        </div>
+<div class="hidden md:flex gap-8">
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#FCF4CB]/80 hover:text-[#EC1678] transition-colors hover:opacity-80 transition-all duration-300" href="#">Trang Chủ</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#FCF4CB]/80 hover:text-[#EC1678] transition-colors hover:opacity-80 transition-all duration-300" href="#">Giới Thiệu</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#EC1678] border-b-2 border-[#EC1678] pb-1 hover:opacity-80 transition-all duration-300" href="#">Về Chúng Tôi</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#FCF4CB]/80 hover:text-[#EC1678] transition-colors hover:opacity-80 transition-all duration-300" href="#">Sản Phẩm</a>
+<a class="font-body-md text-body-md uppercase tracking-widest text-[#FCF4CB]/80 hover:text-[#EC1678] transition-colors hover:opacity-80 transition-all duration-300" href="#">Liên Hệ</a>
+</div>
+<button class="bg-[#EC1678] text-white px-6 py-2 rounded-full font-body-md uppercase tracking-wider hover:opacity-90 transition-opacity flex items-center gap-2 hidden md:flex" style="box-shadow: inset 0 0 10px rgba(255,255,255,0.2);">
+            Khám Phá
+        </button>
+<button class="md:hidden text-white">
+<span class="material-symbols-outlined text-3xl">menu</span>
+</button>
+</nav>
+<!-- Hero Section -->
+<section class="pt-[140px] md:pt-[200px] pb-section-gap px-margin-mobile md:px-margin-desktop relative bg-[#131045]">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-5 z-10 flex flex-col justify-center">
+<span class="font-label-sm text-label-sm text-[#EC1678] uppercase tracking-[0.2em] mb-4 block border border-[#EC1678]/30 px-3 py-1 rounded-full w-max">CHÚNG TÔI LÀ AI</span>
+<h1 class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl text-white mb-6 leading-tight">
+                    Được Tạo Ra Với <br/>
+<span class="text-[#EC1678] italic text-glow">Mục Đích</span>
+</h1>
+<p class="font-body-lg text-body-lg text-[#FCF4CB]/80 max-w-md">
+                    Creamtail được sinh ra từ niềm đam mê đem tinh hoa nông sản Việt Nam hòa quyện cùng nghệ thuật ẩm thực thế giới.
+                </p>
+</div>
+<div class="lg:col-span-7 relative mt-12 lg:mt-0">
+<div class="relative rounded-4xl overflow-hidden soft-shadow group border border-[#FCF4CB]/10">
+<div class="absolute inset-0 bg-[#131045]/20 mix-blend-overlay z-10 group-hover:bg-transparent transition-all duration-700"></div>
+<img alt="Macro photography of artisanal gelato ingredients with rich dark background and vibrant fruit textures" class="w-full h-auto object-cover transform scale-105 group-hover:scale-100 transition-transform duration-1000 ease-out" data-alt="A highly detailed macro photograph of artisanal gelato ingredients, focusing on the vivid, textured surface of a fresh lychee and rich dark berries. The composition features glossy, cascading dark red and golden fruit syrups being poured over the frosted fruit on a textured, dark ceramic plate. The lighting is soft and directional, creating a moody, high-end culinary aesthetic consistent with luxury food styling. The background is a dark, mottled slate, emphasizing the vibrant colors of the ingredients." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE6Ah-fx9lTuJ-yAl5GSEkWU3ADwNE8qQYiyp25AZ9USEKTApLkdgb1O-39c-enRVcjIM_nooo8I-mENOfXI7a2NyW9-sDVi9n6aVof5_dKFjUvmnZBRakRPsBzl0JbVhzcj4uS0tpjA7coSHn_A2fMbtTsuSuWPj6YelE41pKN-fv_-jGzc0ZwFOiCZ7VbkPIWxawteg5nSV4HqvtHlobYFXAzQ077QarKyDprLhIL6XI4gW_C0jQSw65CBal6gPNfbSMtRvsm9Tn"/>
+</div>
+<!-- Decorative element -->
+<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-[#EC1678]/20 rounded-full blur-3xl z-0"></div>
+</div>
+</div>
+</section>
+<!-- Manifesto Quote Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-[#131045] relative overflow-hidden text-center flex flex-col items-center justify-center min-h-[60vh] border-t border-[#FCF4CB]/10">
+<div class="max-w-4xl mx-auto z-10 relative">
+<span class="material-symbols-outlined text-6xl text-white/10 absolute -top-10 -left-10 transform -scale-x-100">format_quote</span>
+<h2 class="font-headline-lg text-headline-lg text-white mb-8 leading-snug">
+                Chúng tôi không chỉ làm kem.<br/>
+                Chúng tôi tạo ra <span class="text-[#EC1678] italic font-serif">kỳ tích</span> từ đất mẹ Việt Nam.
+            </h2>
+<p class="font-label-sm text-label-sm text-[#FCF4CB]/60 uppercase tracking-[0.2em] font-bold">
+                NHÀ SÁNG LẬP CREAMTAIL
+            </p>
+</div>
+</section>
+<!-- Vision & Mission Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-[#131045] relative -mt-1 rounded-b-[40px]">
+<div class="max-w-[1440px] mx-auto">
+<div class="text-center mb-16">
+<span class="font-label-sm text-label-sm text-[#EC1678] uppercase tracking-[0.2em] mb-4 block">TẦM NHÌN &amp; SỨ MỆNH</span>
+<h2 class="font-display-xl-mobile md:font-headline-lg text-display-xl-mobile md:text-headline-lg text-white">
+                    Định Hướng <span class="text-[#EC1678] italic">Phát Triển</span>
+</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter max-w-5xl mx-auto">
+<!-- Mission Card -->
+<div class="bg-white/5 p-10 md:p-14 rounded-4xl flex flex-col justify-center min-h-[400px] relative overflow-hidden soft-shadow border border-[#FCF4CB]/10">
+<div class="absolute top-0 right-0 w-64 h-64 bg-[#EC1678]/10 rounded-full blur-3xl -mr-20 -mt-20 pointer-events-none"></div>
+<span class="material-symbols-outlined text-[#EC1678] mb-6">flag</span>
+<h3 class="font-label-sm text-label-sm text-[#EC1678] uppercase tracking-[0.2em] mb-4">SỨ MỆNH</h3>
+<h4 class="font-headline-md text-headline-md text-white mb-6 leading-tight">
+                        Đưa Trái Cây<br/>Việt Thành <span class="text-[#EC1678] italic font-serif">Bản Sắc</span> Thế Giới
+                    </h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/80">
+                        Gìn giữ hương vị tự nhiên và kết tinh tinh hoa nông sản Việt qua từng mẻ kem, nâng tầm ẩm thực Việt và xây dựng hệ sinh thái bền vững cho nông nghiệp địa phương.
+                    </p>
+</div>
+<!-- Vision Card -->
+<div class="bg-white/5 p-10 md:p-14 rounded-4xl flex flex-col justify-center min-h-[400px] border border-[#FCF4CB]/10 soft-shadow">
+<span class="material-symbols-outlined text-[#EC1678] mb-6">visibility</span>
+<h3 class="font-label-sm text-label-sm text-[#EC1678]/80 uppercase tracking-[0.2em] mb-4">TẦM NHÌN</h3>
+<h4 class="font-headline-md text-headline-md text-white mb-6 leading-tight">
+                        Thương Hiệu Rượu Kem Việt Cao Cấp Hàng Đầu <span class="text-[#EC1678] italic font-serif">Đông Nam Á</span>
+</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/80">
+                        Trở thành biểu tượng tráng miệng cao cấp, mang sự sáng tạo độc đáo của Việt Nam ra thế giới, là niềm tự hào của ẩm thực đương đại.
+                    </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Values Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-[#131045]">
+<div class="max-w-[1440px] mx-auto">
+<div class="text-center mb-16">
+<span class="font-label-sm text-label-sm text-[#EC1678] uppercase tracking-[0.2em] mb-4 block">GIÁ TRỊ CỐT LÕI</span>
+<h2 class="font-display-xl-mobile md:font-headline-lg text-display-xl-mobile md:text-headline-lg text-white">
+                    Những Gì <span class="text-[#EC1678] italic">Định Hình</span> Chúng Tôi
+                </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+<!-- Value 1 -->
+<div class="bg-white/5 border border-[#FCF4CB]/10 p-8 rounded-3xl soft-shadow hover:-translate-y-2 transition-transform duration-300">
+<div class="w-12 h-12 bg-[#FCF4CB]/10 rounded-full flex items-center justify-center mb-6 text-[#EC1678]">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-4">Tôn Trọng Tự Nhiên</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Nguyên liệu sạch, không sử dụng chất bảo quản hoá học. Chúng tôi giữ gìn bản sắc tự nhiên của từng loại trái cây.</p>
+</div>
+<!-- Value 2 -->
+<div class="bg-white/5 border border-[#FCF4CB]/10 p-8 rounded-3xl soft-shadow hover:-translate-y-2 transition-transform duration-300">
+<div class="w-12 h-12 bg-[#FCF4CB]/10 rounded-full flex items-center justify-center mb-6 text-[#EC1678]">
+<span class="material-symbols-outlined">star</span>
+</div>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-4">Chất Lượng Vượt Trội</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Mỗi mẻ kem đều phải vượt qua những tiêu chuẩn kiểm định khắt khe nhất để đạt được độ mịn màng tuyệt đối.</p>
+</div>
+<!-- Value 3 -->
+<div class="bg-white/5 border border-[#FCF4CB]/10 p-8 rounded-3xl soft-shadow hover:-translate-y-2 transition-transform duration-300">
+<div class="w-12 h-12 bg-[#FCF4CB]/10 rounded-full flex items-center justify-center mb-6 text-[#EC1678]">
+<span class="material-symbols-outlined">diversity_3</span>
+</div>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-4">Trách Nhiệm Cộng Đồng</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Đồng hành cùng người nông dân, đảm bảo thu nhập ổn định và cải thiện chất lượng cuộc sống tại các vùng nguyên liệu.</p>
+</div>
+<!-- Value 4 -->
+<div class="bg-white/5 border border-[#FCF4CB]/10 p-8 rounded-3xl soft-shadow hover:-translate-y-2 transition-transform duration-300">
+<div class="w-12 h-12 bg-[#FCF4CB]/10 rounded-full flex items-center justify-center mb-6 text-[#EC1678]">
+<span class="material-symbols-outlined">lightbulb</span>
+</div>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-4">Sáng Tạo Không Ngừng</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Luôn tìm tòi và thử nghiệm những sự kết hợp mới mẻ, mang lại bất ngờ qua từng bộ sưu tập hương vị mới.</p>
+</div>
+<!-- Value 5 -->
+<div class="bg-white/5 border border-[#FCF4CB]/10 p-8 rounded-3xl soft-shadow hover:-translate-y-2 transition-transform duration-300">
+<div class="w-12 h-12 bg-[#FCF4CB]/10 rounded-full flex items-center justify-center mb-6 text-[#EC1678]">
+<span class="material-symbols-outlined">handshake</span>
+</div>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-4">Đồng Hành Cùng Nông Dân</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Hỗ trợ kỹ thuật và cam kết thu mua dài hạn, góp phần nâng tầm giá trị nông sản Việt trên thị trường cao cấp.</p>
+</div>
+<!-- Value 6 -->
+<div class="bg-white/5 border border-[#FCF4CB]/10 p-8 rounded-3xl soft-shadow hover:-translate-y-2 transition-transform duration-300">
+<div class="w-12 h-12 bg-[#FCF4CB]/10 rounded-full flex items-center justify-center mb-6 text-[#EC1678]">
+<span class="material-symbols-outlined">sentiment_very_satisfied</span>
+</div>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-4">Trải Nghiệm Khách Hàng</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Luôn đặt khách hàng làm trọng tâm, mang đến sự hài lòng tuyệt đối từ hương vị cho đến dịch vụ chăm sóc.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Timeline Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-[#131045]">
+<div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<div class="lg:col-span-5 mb-16 lg:mb-0 lg:sticky lg:top-40 h-fit">
+<span class="font-label-sm text-label-sm text-[#EC1678] uppercase tracking-[0.2em] mb-4 block">HÀNH TRÌNH TĂNG TRƯỞNG</span>
+<h2 class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl text-white mb-6 leading-tight">
+                    Từ Ý Tưởng<br/>Đến <br/><span class="text-[#EC1678] italic font-serif">Hiện Thực</span>
+</h2>
+<p class="font-body-lg text-body-lg text-[#FCF4CB]/70 max-w-md">
+                    Từng cột mốc là một bước chuyển mình để tạo ra một biểu tượng tráng miệng mới cho người Việt Nam và thế giới.
+                </p>
+</div>
+<div class="lg:col-span-7 relative">
+<!-- Vertical Line -->
+<div class="absolute left-[11px] top-2 bottom-2 w-[2px] bg-white/10"></div>
+<div class="space-y-12 pl-12 relative">
+<!-- Timeline Item 1 -->
+<div class="relative">
+<div class="absolute -left-[45px] top-[6px] w-6 h-6 bg-[#131045] border-4 border-[#EC1678] rounded-full z-10"></div>
+<span class="font-label-sm text-label-sm text-[#EC1678] font-bold mb-2 block">2019</span>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-3">Khởi Tạo Ý Tưởng</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Ý tưởng kết hợp giữa rượu trái cây lên men Việt Nam và công nghệ gelato ra đời sau một chuyến du lịch từ châu Âu về Việt Nam.</p>
+</div>
+<!-- Timeline Item 2 -->
+<div class="relative">
+<div class="absolute -left-[45px] top-[6px] w-6 h-6 bg-[#131045] border-4 border-[#EC1678] rounded-full z-10"></div>
+<span class="font-label-sm text-label-sm text-[#EC1678] font-bold mb-2 block">2021</span>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-3">Nghiên Cứu Lên Men</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Giai đoạn R&amp;D để tìm ra tỷ lệ chuẩn xác giữa cồn lên men, độ ngọt và kết cấu kem để không làm đông đá nhưng vẫn bảo lưu hương vị đặc trưng.</p>
+</div>
+<!-- Timeline Item 3 -->
+<div class="relative">
+<div class="absolute -left-[45px] top-[6px] w-6 h-6 bg-[#131045] border-4 border-[#EC1678] rounded-full z-10"></div>
+<span class="font-label-sm text-label-sm text-[#EC1678] font-bold mb-2 block">2023</span>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-3">Khởi Bước Xây Dựng</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Làm việc trực tiếp với các vùng nguyên liệu để chuẩn hóa quy trình đầu vào. Thành lập xưởng sản xuất chuẩn quốc tế.</p>
+</div>
+<!-- Timeline Item 4 -->
+<div class="relative">
+<div class="absolute -left-[45px] top-[6px] w-6 h-6 bg-[#131045] border-4 border-white/30 rounded-full z-10"></div>
+<span class="font-label-sm text-label-sm text-[#FCF4CB]/50 font-bold mb-2 block">2024</span>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white/50 mb-3">Ra Mắt Thị Trường</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/40">Creamtail chính thức được trình làng. Bộ sưu tập đầu tiên thu hút mạnh giới trẻ và những người có phong cách sống độc đáo.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Future Goals Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop bg-[#131045] relative overflow-hidden">
+<div class="max-w-[1440px] mx-auto relative z-10">
+<div class="text-center mb-16">
+<span class="font-label-sm text-label-sm text-[#EC1678] uppercase tracking-[0.2em] mb-4 block">MỤC TIÊU TƯƠNG LAI</span>
+<h2 class="font-display-xl-mobile md:font-headline-lg text-display-xl-mobile md:text-headline-lg text-white">
+                    Chúng Tôi Đang Hướng Tới <span class="text-[#EC1678] italic font-serif">Đâu</span>
+</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+<!-- Goal 1 -->
+<div class="glass-panel p-8 rounded-3xl text-center hover:bg-white/10 transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl text-[#EC1678] mb-6">public</span>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-4">Mở Rộng Quốc Tế</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Mang thương hiệu Creamtail xuất khẩu ra các thị trường như Singapore, Hàn Quốc và khu vực châu Âu.</p>
+</div>
+<!-- Goal 2 -->
+<div class="glass-panel p-8 rounded-3xl text-center hover:bg-white/10 transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl text-[#EC1678] mb-6">storefront</span>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-4">Nhượng Quyền Thương Hiệu</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">Xây dựng hệ sinh thái nhượng quyền bền vững cho các đối tác chiến lược tại khu vực trọng điểm.</p>
+</div>
+<!-- Goal 3 -->
+<div class="glass-panel p-8 rounded-3xl text-center hover:bg-white/10 transition-colors duration-300">
+<span class="material-symbols-outlined text-4xl text-[#EC1678] mb-6">psychiatry</span>
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-4">Phát Triển Bền Vững</h4>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70">100% bao bì sử dụng chất liệu tự hủy và thiết lập chuỗi cung ứng chuẩn xanh tại Việt Nam.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-[120px] px-margin-mobile md:px-margin-desktop bg-[#131045] text-center border-t border-[#FCF4CB]/10">
+<div class="max-w-3xl mx-auto flex flex-col items-center">
+<span class="font-label-sm text-label-sm text-[#EC1678] uppercase tracking-[0.2em] mb-4 block">BƯỚC TIẾP THEO</span>
+<h2 class="font-display-xl-mobile md:font-display-xl text-display-xl-mobile md:text-display-xl text-white mb-6 leading-tight">
+                Khám Phá Sản Phẩm Của <span class="text-[#EC1678] italic font-serif">Chúng Tôi</span>
+</h2>
+<p class="font-body-lg text-body-lg text-[#FCF4CB]/70 mb-10 max-w-lg">
+                Thưởng thức những hương vị kem độc đáo nhất đang chờ bạn nếm thử.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-[#EC1678] text-white px-8 py-4 rounded-full font-subtitle-lg text-subtitle-lg hover:opacity-90 transition-opacity soft-shadow">
+                    Xem Sản Phẩm →
+                </button>
+<button class="bg-transparent border border-[#FCF4CB]/20 text-[#FCF4CB] px-8 py-4 rounded-full font-subtitle-lg text-subtitle-lg hover:bg-white/5 transition-colors">
+                    Liên Hệ Với Chúng Tôi
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#131045] w-full py-section-gap px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between gap-gutter items-start border-t border-[#FCF4CB]/10">
+<div class="flex flex-col max-w-sm">
+<div class="font-headline-md text-headline-md font-bold text-[#EC1678] mb-6">
+                Creamtail
+            </div>
+<p class="font-body-md text-body-md text-[#FCF4CB]/70 mb-6">
+                Premium Gelato thủ công kết hợp cùng cảm hứng trái cây lên men. Tinh tế, tươi mới và tràn đầy cảm xúc.
+            </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-[#FCF4CB]/20 flex items-center justify-center text-[#FCF4CB]/70 hover:text-[#EC1678] hover:border-[#EC1678] transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-[#FCF4CB]/20 flex items-center justify-center text-[#FCF4CB]/70 hover:text-[#EC1678] hover:border-[#EC1678] transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">mail</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col md:flex-row gap-16 w-full md:w-auto">
+<div class="flex flex-col gap-4">
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-2">Khám Phá</h4>
+<a class="font-body-md text-body-md text-[#FCF4CB]/70 hover:text-[#EC1678] transition-colors" href="#">Trang Chủ</a>
+<a class="font-body-md text-body-md text-[#FCF4CB]/70 hover:text-[#EC1678] transition-colors" href="#">Giới Thiệu</a>
+<a class="font-body-md text-body-md text-[#EC1678]" href="#">Về Chúng Tôi</a>
+<a class="font-body-md text-body-md text-[#FCF4CB]/70 hover:text-[#EC1678] transition-colors" href="#">Sản Phẩm</a>
+<a class="font-body-md text-body-md text-[#FCF4CB]/70 hover:text-[#EC1678] transition-colors" href="#">Liên Hệ</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-subtitle-lg text-subtitle-lg text-white mb-2">Liên Hệ</h4>
+<div class="flex items-start gap-2 text-[#FCF4CB]/70 font-body-md text-body-md">
+<span class="material-symbols-outlined text-xl mt-1">location_on</span>
+<span>TP. Hồ Chí Minh, Việt Nam</span>
+</div>
+<div class="flex items-center gap-2 text-[#FCF4CB]/70 font-body-md text-body-md">
+<span class="material-symbols-outlined text-xl">phone</span>
+<span>0123 456 789</span>
+</div>
+<div class="flex items-center gap-2 text-[#FCF4CB]/70 font-body-md text-body-md">
+<span class="material-symbols-outlined text-xl">mail</span>
+<span>hello@creamtail.vn</span>
+</div>
+</div>
+</div>
+<div class="w-full mt-16 pt-8 border-t border-[#FCF4CB]/10 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
+<span class="font-label-sm text-label-sm text-[#FCF4CB]/50 uppercase tracking-widest">
+                © 2024 CREAMTAIL. PREMIUM GELATO.
+            </span>
+<div class="flex gap-6">
+<a class="font-label-sm text-label-sm text-[#FCF4CB]/50 hover:text-[#EC1678] transition-colors uppercase" href="#">Điều Khoản</a>
+<a class="font-label-sm text-label-sm text-[#FCF4CB]/50 hover:text-[#EC1678] transition-colors uppercase" href="#">Bảo Mật</a>
+</div>
+</div>
+</footer>
+</body></html>
